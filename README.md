@@ -77,7 +77,7 @@
 3. **Contact me** to arrange payment (I'll send you the payment methods)
 4. After payment, I reply with an **activation code** — enter it and unlock permanently
 
-> 📮 Contact: **【fill in your WeChat / email here】**
+> 📮 Contact: **blogjun626@gmail.com**
 >
 > Machine code = your PC's "ID card". Each activation code unlocks only the PC it was issued for.
 
@@ -163,7 +163,7 @@ CleanSwift is ad-free, bundle-free, no data collection, one-time payment for lif
 3. **联系我**获取付款方式，完成付款
 4. 我回复你**激活码**，输入后永久解锁
 
-> 📮 联系购买：**【这里填你的微信号/邮箱】**
+> 📮 联系购买：**blogjun626@gmail.com**
 >
 > 机器码相当于你电脑的"身份证号"，激活码一把钥匙只能开一台电脑的锁，请勿外借。
 
